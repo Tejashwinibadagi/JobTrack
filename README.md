@@ -95,7 +95,7 @@ JobTrack/
 ├── .gitignore
 ├── README.md
 └── index.html
-```
+
 
  Database
 
@@ -136,7 +136,7 @@ Job application records include information such as company, job role, applicati
 
  Author
 
-**Tejashwini Badagi**
+Tejashwini Badagi
 
 Computer Science and Engineering Graduate
 
@@ -144,18 +144,18 @@ GitHub: https://github.com/Tejashwinibadagi
 
 Live Project: https://tejashwinibadagi.github.io/JobTrack/
 
----
+
 
  Application Screenshots
 
-### Screenshot 1
+Screenshot 1
 ![Screenshot 1](Screenshot%20(354).png)
 
-### Screenshot 2
+Screenshot 2
 ![Screenshot 2](Screenshot%20(355).png)
 
-### Screenshot 3
+Screenshot 3
 ![Screenshot 3](Screenshot%20(356).png)
 
-### Screenshot 4
+Screenshot 4
 ![Screenshot 4](Screenshot%20(357).png)
